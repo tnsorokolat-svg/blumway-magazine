@@ -1,39 +1,29 @@
 type Locale = "uk" | "en" | "ru";
-const data = {
-  uk: {
-    back:"Повернутися до журналу", note:"Нові матеріали цього напрямку з’являтимуться тут у міру виходу. Ми готуємо перші редакційні історії BLUMWAY.",
-    footer:"Незалежне міжнародне медіа",
-    sections:{
-      inside:["Свідомість і життя","01","Про внутрішній світ, психологію, уважність до себе та маленькі відкриття повсякденності.","Простір для розмов про те, що формує нас зсередини."],
-      people:["Люди","02","Особисті історії, відверті інтерв’ю та досвід людей, які змінюють свій світ і надихають інших.","Кожна людина — окрема історія, варта бути почутою."],
-      "creative-world":["Творчий світ","03","Книги, література, мистецтво, дизайн та ідеї, що формують сучасну культуру.","Досліджуємо творчість як спосіб мислити, відчувати й бачити інакше."],
-      places:["Місця","04","Міста, подорожі, культури й простори, у яких відчувається характер часу та людей.","Подорожуємо не лише заради відстані, а й заради розуміння."]
-    }
-  },
-  en: {
-    back:"Back to the journal", note:"New stories in this section will appear here as they are published. We are preparing the first BLUMWAY editorial features.",
-    footer:"An independent international media",
-    sections:{
-      inside:["Mind & Life","01","Exploring inner life, psychology, mindfulness and the small discoveries of everyday living.","A space for thoughtful conversations about what shapes us from within."],
-      people:["People","02","Personal stories, candid interviews and the experiences of people who shape their worlds and inspire others.","Every person has a story worth hearing."],
-      "creative-world":["Creative World","03","Books, literature, art, design and ideas shaping contemporary culture.","Exploring creativity as a way to think, feel and see differently."],
-      places:["Places","04","Cities, journeys, cultures and spaces that reveal the character of their time and people.","We travel not only to cross distance, but to deepen understanding."]
-    }
-  },
-  ru: {
-    back:"Вернуться к журналу", note:"Новые материалы этого направления будут появляться здесь по мере публикации. Мы готовим первые редакционные истории BLUMWAY.",
-    footer:"Независимое международное медиа",
-    sections:{
-      inside:["Сознание и жизнь","01","О внутреннем мире, психологии, внимании к себе и маленьких открытиях повседневности.","Пространство для разговоров о том, что формирует нас изнутри."],
-      people:["Люди","02","Личные истории, откровенные интервью и опыт людей, которые меняют свой мир и вдохновляют других.","Каждый человек — отдельная история, достойная быть услышанной."],
-      "creative-world":["Творческий мир","03","Книги, литература, искусство, дизайн и идеи, формирующие современную культуру.","Исследуем творчество как способ мыслить, чувствовать и видеть иначе."],
-      places:["Места","04","Города, путешествия, культуры и пространства, в которых чувствуется характер времени и людей.","Путешествуем не только ради расстояния, но и ради понимания."]
-    }
-  }
-} as const;
 const home = {uk:"/",en:"/en",ru:"/ru"};
+const content = {
+ uk:{back:"Повернутися до журналу",note:"Перші авторські матеріали BLUMWAY готуються до публікації.",footer:"Незалежний жіночий журнал",items:{
+ inside:["Внутрішній світ","01","Психологія, самоусвідомлення, стосунки із собою та мистецтво змінюватися.","Тут ми говоримо про внутрішню свободу, складні почуття та право обирати власний шлях."],
+ women:["Жінки","02","Особисті історії, портрети, інтерв’ю та досвід, який надихає.","Голоси жінок, їхні рішення, відкриття та історії життя без готових сценаріїв."],
+ culture:["Культура","03","Книги, мистецтво, кіно, дизайн та ідеї сучасного світу.","Досліджуємо культуру як простір натхнення, діалогу та нових поглядів."],
+ living:["Життя","04","Подорожі, міста, простір, стиль і краса повсякденності.","Про місця, звички та маленькі радощі, з яких складається наше життя."],
+ "work-money":["Справа і гроші","05","Кар’єра, власна справа, фінансова незалежність і нові можливості.","Чесні розмови про роботу, гроші, амбіції та свободу створювати власні правила."],
+ "between-the-lines":["Між рядками","06","Есеї, авторські колонки, листи та тексти, що залишаються з нами.","Тексти з особистим голосом — про досвід, пам’ять, вибір і те, що важко назвати." ]}},
+ en:{back:"Back to the journal",note:"The first original BLUMWAY features are being prepared for publication.",footer:"An independent women's magazine",items:{
+ inside:["Inner Life","01","Psychology, self-discovery, our relationship with ourselves and the art of change.","A space for inner freedom, complex feelings and the right to choose your own path."],
+ women:["Women","02","Personal stories, portraits, interviews and experiences that inspire.","Women's voices, choices, discoveries and lives beyond ready-made scripts."],
+ culture:["Culture","03","Books, art, cinema, design and ideas shaping the contemporary world.","Culture as a space for inspiration, dialogue and new perspectives."],
+ living:["Living","04","Travel, cities, spaces, style and the beauty of everyday life.","The places, rituals and small pleasures that make a life."],
+ "work-money":["Work & Money","05","Careers, entrepreneurship, financial independence and new possibilities.","Honest conversations about work, money, ambition and making your own rules."],
+ "between-the-lines":["Between the Lines","06","Essays, columns, letters and words that stay with us.","Personal writing about experience, memory, choice and the things that are hard to name."]}},
+ ru:{back:"Вернуться к журналу",note:"Первые авторские материалы BLUMWAY готовятся к публикации.",footer:"Независимый женский журнал",items:{
+ inside:["Внутренний мир","01","Психология, самопознание, отношения с собой и искусство меняться.","Здесь мы говорим о внутренней свободе, сложных чувствах и праве выбирать свой путь."],
+ women:["Женщины","02","Личные истории, портреты, интервью и опыт, который вдохновляет.","Голоса женщин, их решения, открытия и истории жизни без готовых сценариев."],
+ culture:["Культура","03","Книги, искусство, кино, дизайн и идеи современного мира.","Исследуем культуру как пространство вдохновения, диалога и новых взглядов."],
+ living:["Жизнь","04","Путешествия, города, пространство, стиль и красота повседневности.","О местах, привычках и маленьких радостях, из которых складывается наша жизнь."],
+ "work-money":["Дело и деньги","05","Карьера, своё дело, финансовая независимость и новые возможности.","Честные разговоры о работе, деньгах, амбициях и свободе создавать собственные правила."],
+ "between-the-lines":["Между строк","06","Эссе, авторские колонки, письма и тексты, которые остаются с нами.","Тексты с личным голосом — об опыте, памяти, выборе и том, что трудно назвать."]}}
+} as const;
 export default function EditorialSection({locale,slug}:{locale:Locale;slug:string}) {
-  const item = data[locale].sections[slug as keyof typeof data.uk.sections];
-  if (!item) return <main className="section-page"><a className="back-link" href={home[locale]}>{data[locale].back}</a><h1>BLUMWAY</h1></main>;
-  return <main className="site-shell"><div className="topline"><span>BLUMWAY · THE ART OF BECOMING</span><div className="languages">{(["uk","en","ru"] as const).map(lang=><a key={lang} href={home[lang]} className={locale===lang?"active":""}>{lang.toUpperCase()}</a>)}</div></div><header className="masthead"><a className="wordmark" href={home[locale]}>BLUMWAY</a><div className="tagline">The Art of Becoming</div></header><section className="section-page"><a className="back-link" href={home[locale]}>← {data[locale].back}</a><div className="section-number">{item[1]} / BLUMWAY</div><h1>{item[0]}</h1><p className="section-intro">{item[2]}</p><div className="section-note"><p>{item[3]}</p><p>{data[locale].note}</p></div></section><footer className="section-footer"><span>© {new Date().getFullYear()} BLUMWAY</span><span>{data[locale].footer}</span></footer></main>;
+ const t=content[locale]; const item=t.items[slug as keyof typeof t.items];
+ return <main className="bw-site"><div className="bw-topline"><span>BLUMWAY · THE ART OF BECOMING</span><div className="bw-languages">{(["uk","en","ru"] as const).map(lang=><a key={lang} href={home[lang]} className={locale===lang?"is-current":""}>{lang.toUpperCase()}</a>)}</div></div><header className="bw-masthead"><a className="bw-logo" href={home[locale]}>BLUMWAY</a><span className="bw-tagline">THE ART OF BECOMING</span></header><section className="bw-section-page"><a className="bw-back" href={home[locale]}>← {t.back}</a><span className="bw-kicker">BLUMWAY / {item?.[1] ?? "—"}</span><h1>{item?.[0] ?? "BLUMWAY"}</h1><p className="bw-section-lead">{item?.[2] ?? t.note}</p><div className="bw-section-note"><p>{item?.[3] ?? t.note}</p><p>{t.note}</p></div></section><footer className="bw-footer"><div className="bw-footer-top"><a className="bw-footer-logo" href={home[locale]}>BLUMWAY</a><p>МОЖНО ПО-СВОЕМУ</p><span>{t.footer}</span></div><div className="bw-footer-bottom"><span>© {new Date().getFullYear()} BLUMWAY</span><span>THE ART OF BECOMING</span><div><a href={home[locale]}>Journal</a><a href="#top">Top</a></div></div></footer></main>;
 }
