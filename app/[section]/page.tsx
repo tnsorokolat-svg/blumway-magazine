@@ -1,5 +1,5 @@
 import EditorialSection from "@/components/EditorialSection";
-const allowed = ["inside","people","creative-world","places"];
+const allowed = ["inside","women","culture","living","work-money","between-the-lines"];
 export function generateStaticParams(){ return allowed.map(section=>({section})); }
 export default async function SectionPage({params}:{params:Promise<{section:string}>}) {
   const {section}=await params;
