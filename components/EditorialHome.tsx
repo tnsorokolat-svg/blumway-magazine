@@ -66,7 +66,7 @@ export default function EditorialHome({locale}:{locale:Locale}) {
     <nav className="nav" aria-label="Main navigation">{t.nav.map((item,index)=><a key={item} href={t.slugs[index]}>{item}</a>)}</nav>
     <section className="hero" id="journal"><div className="hero-copy"><span className="eyebrow">{t.eyebrow}</span><h1>{t.title}</h1><p>{t.intro}</p><a className="text-link" href="#directions">{t.cta} <span aria-hidden="true">↗</span></a></div><div className="hero-art" role="img" aria-label="Abstract earthy-toned editorial artwork"><span className="art-caption">A JOURNAL OF CULTURE & INNER LIFE</span></div></section>
     <section className="section" id="directions"><div className="section-heading"><div><span className="eyebrow">EXPLORE BLUMWAY</span><h2>{t.directions}</h2></div><span>{t.directionsSub}</span></div><div className="directions">
-      {t.cards.map(([number,title,description,href])=><a className="direction" href={href} key={number}><small>{number}</small><h3>{title}</h3><p>{description}</p><span className="card-arrow" aria-hidden="true">↗</span></a>)}
+      {t.cards.map(([number,title,description,href])=><a className="direction" href={href} key={number}><small>{number}</small><h3>{title}</h3><p>{description}</p></a>)}
     </div></section>
     <section className="manifesto" id="manifesto"><small>{t.featured}</small><p>{t.manifesto}</p></section>
     <section className="editions" id="editions"><div><small>{t.editions}</small><h2>{t.editionsTitle}</h2><p>{t.editionsText}</p></div><span className="edition-status">{t.editionsCta}</span></section>
